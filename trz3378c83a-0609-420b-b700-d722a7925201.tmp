@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+</head>
+
+<body>
+
+<div class="card">
+  <h2>Spacega xush kelibsiz</h2>
+
+  <div class="tabs">
+    <div class="active">O‘quvchiman</div>
+    <div>Ota-onaman</div>
+  </div>
+
+  <input type="text" id="login" placeholder="login">
+  <input type="password" id="password" placeholder="Password">
+
+  <p style="color:gray;">QR code orqali kirish</p>
+
+  <button id="btn" disabled>Подтвердить</button>
+</div>
+
+<script>
+const login = document.getElementById("login");
+const password = document.getElementById("password");
+const btn = document.getElementById("btn");
+
+function checkInputs() {
+  btn.disabled = !(login.value.trim() && password.value.trim());
+}
+
+login.addEventListener("input", checkInputs);
+password.addEventListener("input", checkInputs);
+</script>
+
+</body>
+</html>

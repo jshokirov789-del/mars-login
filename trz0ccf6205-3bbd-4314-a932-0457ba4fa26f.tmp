@@ -1,0 +1,11 @@
+
+const login = document.getElementById("login");
+const password = document.getElementById("password");
+const btn = document.getElementById("btn");
+
+function checkInputs() {
+  btn.disabled = !(login.value.trim() && password.value.trim());
+}
+
+login.addEventListener("input", checkInputs);
+password.addEventListener("input", checkInputs);
